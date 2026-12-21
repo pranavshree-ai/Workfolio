@@ -1,0 +1,67 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1612 >> stream
+BT
+/F1 18 Tf
+54 740 Td
+(Multilingual RAG for Government Documents) Tj
+0 -22 Td
+/F1 11 Tf
+(Architectural Notes from Indexing 100K+ Maharashtra GR and Tender PDFs) Tj
+0 -20 Td
+/F1 10 Tf
+(Pranav Jadhav \(work.pranavjadhav.in\)  |  Working Paper · Not peer-reviewed · 2026) Tj
+0 -18 Td
+(--------------------------------------------------------------------------------) Tj
+0 -22 Td
+(Abstract) Tj
+0 -15 Td
+(Public-sector document repositories combine dense tabular layouts, scanned PDFs,) Tj
+0 -15 Td
+(and bilingual Marathi-English phrasing. This working paper documents the practical) Tj
+0 -15 Td
+(retrieval architecture behind GRGPT, a domain-restricted RAG assistant built over) Tj
+0 -15 Td
+(100K+ Maharashtra Government Resolution and tender PDFs indexed in Qdrant) Tj
+0 -15 Td
+(\(1,037,086 vector chunks with Sentence-BERT embeddings\).) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Key Architectural Choices) Tj
+0 -15 Td
+(1. Domain-restricted retrieval with explicit citation grounding.) Tj
+0 -15 Td
+(2. Sentence-BERT dense embeddings paired with lexical search considerations.) Tj
+0 -15 Td
+(3. 2-3 second context retrieval target over a million-vector Qdrant cluster.) Tj
+0 -15 Td
+(4. Structured verification focused on answer correctness and hallucination guardrails.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Limitations) Tj
+0 -15 Td
+(This working paper captures engineering observations from an internship build.) Tj
+0 -15 Td
+(It is not a peer-reviewed benchmark study and does not publish private government) Tj
+0 -15 Td
+(datasets. Full HTML version: https://work.pranavjadhav.in/research/multilingual-rag-gov-documents) Tj
+0 -15 Td
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001905 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1975
+%%EOF

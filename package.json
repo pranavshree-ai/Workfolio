@@ -1,0 +1,44 @@
+{
+  "name": "work-pranavjadhav",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Work by Pranav Jadhav — Personal knowledge base, research journal, and engineering publication.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run src",
+    "generate:pdfs": "node scripts/generate-pdfs.mjs"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.6.2",
+    "gray-matter": "^4.0.3",
+    "lucide-react": "^0.487.0",
+    "marked": "^15.0.7",
+    "next": "^15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "reading-time": "^1.5.0",
+    "sanitize-html": "^2.15.0",
+    "shiki": "^3.2.1",
+    "tailwind-merge": "^3.1.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.12",
+    "@types/react-dom": "^19.0.4",
+    "@types/sanitize-html": "^2.13.0",
+    "eslint": "^9.22.0",
+    "eslint-config-next": "^15.2.4",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
+  }
+}

@@ -1,0 +1,65 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1437 >> stream
+BT
+/F1 18 Tf
+54 740 Td
+(Dual AI-Judge Evaluation for LLM Pipelines) Tj
+0 -22 Td
+/F1 11 Tf
+(Structured Factuality, Coherence, and Drift Telemetry) Tj
+0 -20 Td
+/F1 10 Tf
+(Pranav Jadhav \(work.pranavjadhav.in\)  |  Technical Report · Working Paper · 2026) Tj
+0 -18 Td
+(--------------------------------------------------------------------------------) Tj
+0 -22 Td
+(Abstract) Tj
+0 -15 Td
+(Evaluating production LLM outputs requires repeatable, schema-bound checks rather) Tj
+0 -15 Td
+(than ad-hoc manual spot testing. This technical report summarizes the dual-judge) Tj
+0 -15 Td
+(design used in LLM-Eval, comparing Claude and GPT evaluators with Pydantic) Tj
+0 -15 Td
+(structured output schemas across factuality, coherence, and toxicity.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Recorded Engineering Observations) Tj
+0 -15 Td
+(- Dual independent judges with rubric prompts reached 94% inter-rater agreement) Tj
+0 -15 Td
+(  on internal evaluation runs.) Tj
+0 -15 Td
+(- Local scoring/routing layers kept p50 latency under 50ms.) Tj
+0 -15 Td
+(- Drift monitoring and experiment tracking integrated Evidently AI and MLflow.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Limitations) Tj
+0 -15 Td
+(LLM-as-judge systems inherit evaluator biases and should be paired with periodic) Tj
+0 -15 Td
+(human audits on domain-critical queries. Not peer-reviewed.) Tj
+0 -15 Td
+(Full HTML version: https://work.pranavjadhav.in/research/evaluating-llm-pipelines-dual-judge) Tj
+0 -15 Td
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001730 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1800
+%%EOF

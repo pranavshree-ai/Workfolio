@@ -1,0 +1,16 @@
+# Optional Integration Patch for Existing Portfolio (pranavjadhav.in)
+# DO NOT apply automatically. Review and apply inside e:\personal\portfolio only after approval.
+#
+# Suggested addition in e:\personal\portfolio\frontend\src\components\MagneticDock.jsx
+# (or inside the nav items array passed to <MagneticDock /> in App.jsx):
+#
+--- a/frontend/src/App.jsx
++++ b/frontend/src/App.jsx
+@@ -1,4 +1,4 @@
+ // Add this entry to the navigation items array passed to <MagneticDock />
++  {
++    id: "writing-research",
++    label: "Writing & Research",
++    icon: <BookOpen size={18} />,
++    onClick: () => window.open("https://work.pranavjadhav.in", "_blank", "noopener,noreferrer"),
++  },

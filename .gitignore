@@ -1,0 +1,26 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+build/
+next-env.d.ts
+
+# Env
+.env
+.env.local
+.env*.local
+
+# Testing & logs
+coverage/
+*.log
+npm-debug.log*
+playwright-report/
+test-results/
+
+# OS
+.DS_Store
+Thumbs.db
